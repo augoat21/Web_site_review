@@ -1,0 +1,272 @@
+
+body {
+    background: linear-gradient(rgba(0, 0, 50, 0.7), rgba(0, 0, 50, 0.7)), url('images/rickandgoaty.jpeg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.box {
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    padding: 35px 35px;
+    border-radius: 20px;
+    box-shadow: 0 0 128px 0 rgba(0, 0, 0, 0.1), 0 32px 64px -48px rgba(0, 0, 0, 0.5);
+}
+
+.form-box {
+    width: 450px;
+    margin: 50px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centrer les éléments horizontalement */
+}
+
+.form-box header {
+    font-size: 40px;
+    font-weight: 600;
+    text-align: center;
+    color: #2B547E;
+    margin-bottom: 20px; /* Espacement sous le titre */
+}
+
+.form-box hr {
+    background-color: #2B547E;
+    height: 5px;
+    width: 20%;
+    border: none;
+    margin: 0 auto 20px; /* Centrer la ligne */
+    border-radius: 5px;
+}
+
+.input-container {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    border-radius: 25px; 
+    width: 100%;
+    justify-content: center; /* Centrer les champs */
+}
+
+.input-container input {
+    width:  100%;
+    padding : 15px;
+    border-radius: 25px;
+    outline : none;
+
+}
+
+.icon {
+    padding: 15px;
+    background: transparent;
+    color: #555;
+    background-color: #f1f1f1;
+    min-width: 50px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.input-field {
+    width: 80%; /* Largeur des champs */
+    padding: 10px;
+    border: 1px solid #292dff;
+    border-radius: 4px;
+    margin-left: 10px;
+}
+
+.input-field:focus {
+    color: #2B547E;
+}
+
+.remember {
+    display: flex;
+    font-size: 15px;
+    margin-bottom: 50px;
+    margin-top: 20px;
+}
+
+.remember .check {
+    margin-right: 5px;
+}
+
+.remember span {
+    margin-left: 105px;
+}
+
+.remember span a {
+    text-decoration: none;
+    color: #2B547E;
+}
+
+.remember span a:hover {
+    font-weight: bold;
+}
+
+.btn {
+    width: 80%; /* Largeur du bouton */
+    padding: 10px;
+    background-color: #2B547E;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 18px;
+    margin: 10px auto; /* Centrer le bouton */
+}
+
+.btn:hover {
+    opacity: 0.7;
+}
+
+.links {
+    margin: 25px;
+    text-align: center;
+}
+
+.links1 {
+    margin: 25px;
+}
+
+.links a {
+    text-decoration: none;
+    color: #2B547E;
+}
+
+.links a:hover {
+    font-weight: bold;
+}
+
+/* home page */
+.nav {
+    background-color: #fff;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    line-height: 60px;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 900;
+}
+
+.logo a {
+    text-decoration: none;
+    color: #000;
+}
+
+.right-links a {
+    padding: 0 10px;
+}
+
+main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 60px;
+}
+
+.main-box {
+    display: flex;
+    flex-direction: column;
+    width: 70%;
+}
+
+.main-box .top {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.bottom {
+    width: 100%;
+    margin-top: 20px;
+}
+
+@media only screen and (max-width: 840px) {
+    .main-box .top {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .top .box {
+        margin: 10px 10px;
+    }
+
+    .bottom {
+        margin-top: 0;
+    }
+}
+
+.arrow {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 24px;
+    color: #007bff;
+    text-decoration: none;
+}
+
+.arrow:hover {
+    color: #0056b3;
+}
+
+.message {
+    text-align: center; /* Centrer le texte */
+    padding: 15px 0px;
+    color: rebeccapurple;
+    width: 100%; /* Utiliser toute la largeur */
+}
+.error-message {
+    color: red;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 10px;
+  }
+  .success-message {
+    color: green;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 10px;
+  }
+  
+
+/* Ajoutez ces styles à votre fichier CSS */
+
+.password-container {
+    position: relative;
+    width: 100%; /* Prendre toute la largeur du conteneur parent */
+  }
+  
+  .password-container .input-field {
+    width: 85%; /* Prendre toute la largeur du conteneur */
+    padding-right: 40px; /* Espace pour l'icône */
+  }
+  
+  .password-container .icon {
+    position: absolute;
+    right: 10px; /* Position à droite */
+    top: 50%; /* Centrer verticalement */
+    transform: translateY(-50%); /* Ajuster pour un centrage parfait */
+    cursor: pointer;
+    color: #555; /* Couleur de l'icône */
+    background-color: transparent; /* Fond transparent */
+    border: none; /* Pas de bordure */
+    padding: 0; /* Pas de padding */
+  }
+
+  
+
+
+
+

@@ -1,0 +1,322 @@
+
+footer {
+    background-color: #111; /* Fond sombre */
+    color: white; /* Texte en blanc */
+    padding: 40px 20px; /* Espacement interne */
+    margin-top: auto; /* Pour coller le footer en bas */
+}
+
+.jumbotron {
+    background-color: transparent; /* Fond transparent */
+    margin-bottom: 0; /* Supprime la marge en bas */
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between; /* Espacement entre les colonnes */
+    max-width: 1200px; /* Largeur maximale */
+    margin: 0 auto; /* Centrage */
+}
+
+.col {
+    flex: 1; /* Les colonnes prennent un espace égal */
+    padding: 10px; /* Espacement interne */
+    min-width: 250px; /* Largeur minimale pour éviter le sur-compressement */
+}
+
+h4 {
+    font-size: 1.2em;
+    font-weight: lighter;
+    font-style: italic;
+    margin-bottom: 15px; /* Espacement sous le titre */
+}
+p {
+    font-size: 0.9em;
+    line-height: 1.6; /* Espacement entre les lignes */
+}
+
+a {
+    color: white; /* Liens en blanc */
+    text-decoration: underline; /* Soulignement des liens */
+}
+
+a:hover {
+    color: #ccc; /* Couleur des liens au survol */
+}
+
+
+
+/* Section "Contact" */
+.contact-info {
+    max-width: 400px; /* Largeur maximale */
+}
+
+.light-button button.bt {
+    position: relative;
+    height: 200px;
+    display: flex;
+    align-items: flex-end;
+    outline: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .light-button button.bt .button-holder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+    width: 100px;
+    background-color: #0a0a0a;
+    border-radius: 5px;
+    color: #0f0f0f;
+    font-weight: 700;
+    transition: 300ms;
+    outline: #0f0f0f 2px solid;
+    outline-offset: 20;
+  }
+  
+  .light-button button.bt .button-holder svg {
+    height: 50px;
+    fill: #0f0f0f;
+    transition: 300ms;
+  }
+  
+  .light-button button.bt .light-holder {
+    position: absolute;
+    height: 200px;
+    width: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .light-button button.bt .light-holder .dot  {
+    position: absolute;
+    top: 0;
+    width: 10px;
+    height: 10px;
+    background-color: #0a0a0a;
+    border-radius: 10px;
+    z-index: 2;
+  }
+  
+  .light-button button.bt .light-holder .light {
+    position: absolute;
+    top: 0;
+    width: 200px;
+    height: 200px;
+    clip-path: polygon(50% 0%, 25% 100%, 75% 100%);
+    background: transparent;
+  }
+  
+  .light-button button.bt:hover .button-holder svg {
+    fill: rgba(88, 101, 242, 1);
+  }
+  
+  .light-button button.bt:hover .button-holder {
+    color: rgba(88, 101, 242, 1);
+    outline: rgba(88, 101, 242, 1) 2px solid;
+    outline-offset: 2px;
+  }
+  
+  .light-button button.bt:hover .light-holder .light {
+    background: rgb(255, 255, 255);
+    background: linear-gradient(
+      180deg,
+      rgba(88, 101, 242, 1) 0%,
+      rgba(255, 255, 255, 0) 75%,
+      rgba(255, 255, 255, 0) 100%
+    );
+  }
+/* Alignement du Copyright et du nom AVIWO */
+.text-container {
+    max-width: 400px; 
+    margin: 40px auto; /* Centre le conteneur */
+    text-align: center;
+}
+
+.text-container h3 {
+    font-size: 1.5em; /* Ajuste la taille */
+    font-weight: bold; /* Met en gras */
+    margin-top: 60px; /* Espacement entre le paragraphe et AVIWO */
+}
+
+.light-button1 button.bt1 {
+    position: relative;
+    height: 200px;
+    display: flex;
+    align-items: flex-end;
+    outline: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+  
+.light-button1 button.bt1 .button-holder1 {
+    display: flex;                                             
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+    width: 100px;
+    background-color: #0a0a0a;
+    border-radius: 5px;
+    color: #0f0f0f;
+    font-weight: 700;
+    transition: 300ms;
+    outline: #0f0f0f 2px solid;
+    outline-offset: 20;
+}
+  
+.light-button1 button.bt1 .button-holder1 svg {
+    height: 60px;
+    
+    width: 60px;
+    fill: #0f0f0f;
+    transition: 300ms;
+}
+  
+.light-button1 button.bt1 .light-holder1 {
+    position: absolute;
+    height: 200px;
+    width: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+  
+.light-button1 button.bt1 .light-holder1 .dot1 {
+    position: absolute;
+    top: 0;
+    width: 10px;
+    height: 10px;
+    background-color: #0a0a0a;
+    border-radius: 10px;
+    z-index: 2;
+}
+  
+.light-button1 button.bt1 .light-holder1 .light1 {
+    position: absolute;
+    top: 0;
+    width: 200px;
+    height: 200px;
+    clip-path: polygon(50% 0%, 25% 100%, 75% 100%);
+    background: transparent;
+    transition: 300ms;
+}
+  
+/* Changement de couleur pour Instagram */
+.light-button1 button.bt1:hover .button-holder1 svg {
+    fill: #e1306c; /* Couleur Instagram */
+}
+  
+.light-button1 button.bt1:hover .button-holder1 {
+    color: #e1306c;
+    outline: #e1306c 2px solid;
+    outline-offset: 2px;
+}
+  
+.light-button1 button.bt1:hover .light-holder1 .light1 {
+    background: rgb(255, 0, 0);
+    background: linear-gradient(
+      180deg,
+      rgba(255, 0, 0, 1) 0%,
+      rgba(255, 255, 255, 0) 75%,
+      rgba(255, 255, 255, 0) 100%
+    );
+}
+.social-buttons {
+    display: flex;
+    gap: 15px; /* Espacement entre les boutons */
+    justify-content: center; /* Centre les boutons */
+    align-items: center;
+}
+
+.light-button2 button.bt2 {
+  position: relative;
+  height: 200px;
+  display: flex;
+  align-items: flex-end;
+  outline: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.light-button2 button.bt2 .button-holder2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100px;
+  width: 100px;
+  background-color: #0a0a0a; /* Fond noir */
+  border-radius: 5px;
+  color: #fff; /* Texte en blanc */
+  font-weight: 700;
+  transition: 300ms;
+  outline: 2px solid transparent; /* Contour transparent par défaut */
+  outline-offset: 20px;
+}
+
+.light-button2 button.bt2 .button-holder2 svg {
+  height: 60px;
+  width: 60px;
+  fill: #0f0f0f; /* Logo en gris par défaut */
+  transition: 300ms;
+}
+
+.light-button2 button.bt2 .light-holder2 {
+  position: absolute;
+  height: 200px;
+  width: 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.light-button2 button.bt2 .light-holder2 .dot2 {
+  position: absolute;
+  top: 0;
+  width: 10px;
+  height: 10px;
+  background-color: #0a0a0a; /* Point noir par défaut */
+  border-radius: 10px;
+  z-index: 2;
+}
+
+.light-button2 button.bt2 .light-holder2 .light2 {
+  position: absolute;
+  top: 0;
+  width: 200px;
+  height: 200px;
+  clip-path: polygon(50% 0%, 25% 100%, 75% 100%);
+  background: transparent; /* Fond transparent par défaut */
+  transition: 300ms;
+}
+
+/* Effet de survol (hover) */
+.light-button2 button.bt2:hover .button-holder2 svg {
+  fill: #fff; /* Logo devient blanc pendant le survol */
+}
+
+.light-button2 button.bt2:hover .button-holder2 {
+  color: #fff; /* Texte reste blanc pendant le survol */
+  outline: 2px solid #fff; /* Contour blanc pendant le survol */
+  outline-offset: 2px;
+}
+
+.light-button2 button.bt2:hover .light-holder2 .light2 {
+  background: rgb(255, 255, 255); /* Lumière blanche pendant le survol */
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 1) 0%,
+    rgba(0, 0, 0, 0) 75%,
+    rgba(0, 0, 0, 0) 100%
+  );
+}
+  

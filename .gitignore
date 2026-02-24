@@ -1,0 +1,16 @@
+# Configuration base de données (ne jamais versionner)
+connectBdd.php
+
+# Fichier de config d'exemple fourni à la place
+# (créer un connectBdd.example.php avec des valeurs fictives)
+
+# Dumps SQL avec données réelles
+bdsitefilm1 (1).sql
+bdsitefilm1.sql
+
+# Dossier compte rendu (documents personnels)
+COMPTE RENDU/
+
+# Fichiers système Windows
+desktop.ini
+Thumbs.db

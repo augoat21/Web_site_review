@@ -1,0 +1,61 @@
+.fiche-utilisateur {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.fiche-utilisateur h1 {
+    text-align: center;
+    color: #2B547E;
+}
+.fiche-utilisateur .info {
+    margin-bottom: 15px;
+}
+.fiche-utilisateur .info label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+.fiche-utilisateur .info span {
+    display: block;
+    padding: 10px;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+.fiche-utilisateur .info .mot-de-passe {
+    display: flex;
+    align-items: center;
+}
+.fiche-utilisateur .info .mot-de-passe button {
+    margin-left: 10px;
+    padding: 5px 10px;
+    background: #2B547E;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.fiche-utilisateur .info .mot-de-passe button:hover {
+    background: #1a3a5a;
+}
+.fiche-utilisateur a {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #2B547E;
+    text-decoration: none;
+}
+.fiche-utilisateur a:hover {
+    text-decoration: underline;
+}
+body {
+    background: url('images/background.jpg') no-repeat center center fixed;
+    background-size: 100% 100%; /* L'image couvre tout l'écran */
+    background-position: center; /* Centre l'image */
+    background-repeat: no-repeat; /* Pas de répétition */
+    background-attachment: fixed; /* L'image reste fixe lors du scroll */
+  
+}

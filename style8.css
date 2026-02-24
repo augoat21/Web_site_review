@@ -1,0 +1,108 @@
+/* Global Styles */
+body {
+    background: url('images/background.jpg') no-repeat center center fixed;
+    background-size: 100% 100%; /* L'image couvre tout l'écran */
+    background-position: center; /* Centre l'image */
+    background-repeat: no-repeat; /* Pas de répétition */
+    background-attachment: fixed; /* L'image reste fixe lors du scroll */
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Container du formulaire */
+.avis-form-container {
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    border-radius: 10px;
+    padding: 40px;
+    width: 400px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    color: #fff;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Titre du formulaire */
+.avis-form-container h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin: 15px 0 5px;
+    font-size: 1rem;
+    text-align: left;
+    color: #fff;
+}
+
+/* Input text and number */
+input[type="text"], input[type="number"], textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    background-color: #fff;
+    color: #333;
+    transition: border-color 0.3s ease-in-out;
+}
+
+input[type="text"]:focus, input[type="number"]:focus, textarea:focus {
+    border-color: #2575fc;
+    outline: none;
+}
+
+/* Textarea */
+textarea {
+    height: 150px;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+/* Boutons */
+button {
+    background-color: #2575fc;
+    color: white;
+    font-size: 1rem;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s ease-in-out;
+}
+
+button:hover {
+    background-color: #1c4fbb;
+}
+
+button[type="button"] {
+    background-color: #ccc;
+    color: #333;
+    margin-top: 10px;
+}
+
+button[type="button"]:hover {
+    background-color: #999;
+}
+
+/* Animation FadeIn */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

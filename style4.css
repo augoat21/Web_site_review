@@ -1,0 +1,94 @@
+/* style4.css */
+
+/* Appliquer une image de fond à la page */
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('images/simspon.jpeg');
+    background-size: 100% 100%; /* Remplit tout l'arrière-plan sans zoom excessif */
+    background-position: center; /* Centre l'image */
+    background-repeat: no-repeat; /* Empêche la répétition de l'image */
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column; /* Aligne les éléments verticalement */
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Prend toute la hauteur de la page */
+}
+
+/* Conteneur du formulaire */
+form {
+    background: rgba(0, 0, 0, 0.7); /* Fond semi-transparent pour améliorer la lisibilité */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    width: 85%;
+    max-width: 500px;
+    margin-top: 20px; /* Espace entre le titre et le formulaire */
+}
+
+/* Style des labels */
+form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* Style des inputs et textarea */
+form input[type="text"],
+form input[type="date"],
+form textarea,
+form input[type="file"] {
+    width: 95%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    background: rgba(255, 255, 255, 0.8);
+}
+
+/* Style du bouton submit */
+form button[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+form button[type="submit"]:hover {
+    background-color: #218838;
+}
+
+/* Style du bouton retour */
+.btn-retour1 {
+    display: block; /* Pour le placer en dessous du formulaire */
+    margin-top: 20px; /* Espace entre le formulaire et le bouton */
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 16px;
+    text-align: center;
+}
+
+.btn-retour1:hover {
+    background-color: #0056b3;
+}
+
+/* Style du titre */
+h2 {
+    text-align: center; /* Centrer le titre */
+    margin-bottom: 20px;
+    color: #4d7ee7;
+    width: 100%;
+    max-width: 500px; /* Même largeur que le formulaire */
+    margin-top: 0; /* Pas de marge en haut */
+}
+
