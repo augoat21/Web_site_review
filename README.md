@@ -71,5 +71,7 @@ L'utilisateur peut mettre un avis, supprimer/modifier le siens.
 ![Footer](images/piedpage.png)
 ![Formulaire inscription](images/inscription.png)
 ![Formulaire avis](images/avis.png)
+![Mes avis](images/mesavis.png)
+![detail avis](images/detail.png)
 
 
