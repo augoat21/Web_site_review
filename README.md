@@ -68,7 +68,7 @@ L'utilisateur peut mettre un avis, supprimer/modifier le siens.
 
 ## Photo site
 ![Premiere page](images/premierepage.png)
-![Footer](images/foot.png)
+![Footer](images/piedpage.png)
 ![Formulaire inscription](images/inscription.png)
 ![Formulaire avis](images/avis.png)
 
