@@ -17,6 +17,14 @@ J'ai utilisé dans mon cas xampp afin d'heberger mon site en local et utilser My
 Ma base de donnée est composé de plusieurs table presenté ensuite.
 ![Base de donnée](images/Capture.png)
 
+## Fonction site
+La navigation sur le site est accessible à tout le monde.
+Vous pouvez voir toute les series/film avec son genre,les plus/mieux notés, celle de cette année/venir ou encore meme avec le nom directement.
+En contre partie pour mettre un avis il est obligé de se connecter ou de crée un compte.
+L'admin peut supprimer une serie ou en ajouter une.
+L'utilisateur peut mettre un avis, supprimer/modifier le siens.
+
+
 ## Fichiers php
 - `action.php` — Affiche les séries du genre action avec pagination et détails complets
 - `ajout_serietrait.php` — Traite l'ajout d'une nouvelle série en base de données (réservé admin)
@@ -57,3 +65,11 @@ Ma base de donnée est composé de plusieurs table presenté ensuite.
 - `supprimerserie.php` — Formulaire pour sélectionner et supprimer une série (réservé admin)
 - `supprimerserietrait.php` — Traite la suppression d'une série et de ses dépendances en base (réservé admin)
 - `thriller.php` — Affiche les séries du genre thriller avec pagination et détails complets
+
+## Photo site
+![Premiere page](images/premierepage.png)
+![Footer](images/foot.png)
+![Formulaire inscription](images/inscription.png)
+![Formulaire avis](images/avis.png)
+
+
